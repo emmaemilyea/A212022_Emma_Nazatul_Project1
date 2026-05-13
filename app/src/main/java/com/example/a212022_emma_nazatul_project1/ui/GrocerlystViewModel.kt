@@ -44,8 +44,8 @@ class GrocerlystViewModel : ViewModel() {
         }
     }
 
-    fun dismissToast() {
-        _uiState.update { it.copy(showToast = false) }
+    fun dismissToast() { //SummaryScreen
+        _uiState.update { it.copy(showToast = false) } //for popup message
     }
 
      //Clears all data to start fresh
