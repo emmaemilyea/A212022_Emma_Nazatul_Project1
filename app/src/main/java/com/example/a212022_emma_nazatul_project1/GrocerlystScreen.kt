@@ -54,7 +54,6 @@ fun GrocerlystApp(
                     onEcoTipsClicked = {
                         navController.navigate(GrocerlystScreen.EcoTips.name)
                     },
-                    // THIS WAS THE MISSING PIECE:
                     onAnalyticsClicked = {
                         navController.navigate(GrocerlystScreen.Analytics.name)
                     }
@@ -93,7 +92,6 @@ fun GrocerlystApp(
             composable(route = GrocerlystScreen.EcoTips.name) {
                 EcoTipsScreen(
                     onListsClicked = { navController.navigate(GrocerlystScreen.Start.name) },
-                    // Updated this to match your Analytics screen name
                     onAnalyticsClicked = { navController.navigate(GrocerlystScreen.Analytics.name) }
                 )
             }
